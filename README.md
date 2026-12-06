@@ -5,9 +5,7 @@
   </a>
 </h1>
 
-<p align="center">
-    <a href="https://komarev.com/ghpvc/?username=your-github-username&color=green"></a>
-</p>
+![](https://komarev.com/ghpvc/?username=MinpuKang&color=green)
 
 ## Hey, I'm Minpu 🙋
 <!-- 敲代码的图片 -->
