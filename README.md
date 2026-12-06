@@ -6,7 +6,7 @@
 </h1>
 
 <p align="center">
-    https://komarev.com/ghpvc/?username=your-github-username&color=green
+    <a href="https://komarev.com/ghpvc/?username=your-github-username&color=green"></a>
 </p>
 
 ## Hey, I'm Minpu 🙋
