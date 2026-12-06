@@ -26,9 +26,3 @@
 
 - 💬 Ask me about anything <a target="_blank" href="https://www.zhihu.com/consult/people/731986790805688320">here</a>
 
-## Project Analysis :point_down:
-
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=MinpuKang&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="Cyan's github stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MinpuKang&layout=compact&theme=buefy&hide_border=true" /> |
-| ------------- | ------------- |
-
-![](https://github-profile-trophy.vercel.app/?username=MinpuKang&theme=flat&column=7&margin-w=10)
